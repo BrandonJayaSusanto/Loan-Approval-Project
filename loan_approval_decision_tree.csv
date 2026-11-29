@@ -1,0 +1,501 @@
+Age,Annual_Income_USD,Credit_Score,Loan_Amount_USD,Employment_Years,Education_Level,Home_Ownership,Loan_Approved
+60,40200,694,36400,14.4,High School,Mortgage,No
+50,89000,771,39400,5.0,Bachelor,Rent,Yes
+36,61600,652,17700,10.7,Bachelor,Rent,Yes
+64,55800,625,5500,7.0,Bachelor,Mortgage,No
+29,63900,664,41200,6.9,High School,Rent,No
+42,98900,732,31800,13.5,Bachelor,Mortgage,Yes
+60,58200,552,46800,12.1,Bachelor,Mortgage,No
+40,77600,501,46100,12.1,Bachelor,Rent,No
+44,87100,638,47200,14.5,Bachelor,Mortgage,No
+32,84200,586,29300,8.1,Bachelor,Rent,No
+32,90900,644,21700,11.4,Master,Own,Yes
+45,63100,652,44600,6.4,Bachelor,Mortgage,No
+57,48600,620,27600,9.6,High School,Own,No
+61,62300,772,14200,7.3,High School,Mortgage,Yes
+45,64900,689,47700,8.5,Master,Rent,Yes
+24,24000,660,49100,4.0,High School,Mortgage,No
+43,86500,725,28300,3.9,Master,Own,Yes
+23,81900,590,8800,3.0,Bachelor,Mortgage,No
+45,35100,723,24400,3.0,Master,Own,No
+51,46100,646,45200,1.9,Bachelor,Own,No
+59,101700,739,50100,13.8,Master,Rent,Yes
+23,102600,609,15200,3.0,Bachelor,Rent,No
+42,75700,555,8300,11.1,Bachelor,Mortgage,No
+54,62200,724,48900,11.1,Bachelor,Mortgage,Yes
+33,68200,695,24500,7.9,Bachelor,Own,Yes
+43,90900,614,32100,3.5,Bachelor,Own,No
+46,72500,604,53400,8.4,Master,Rent,Yes
+48,65100,749,8300,4.6,Master,Rent,Yes
+63,68800,578,37400,12.9,Bachelor,Own,No
+49,53600,780,8700,7.3,Bachelor,Rent,Yes
+37,68900,600,23800,3.9,Bachelor,Own,No
+36,98900,735,45200,6.4,Bachelor,Mortgage,Yes
+24,62600,638,26700,4.0,High School,Mortgage,No
+58,53700,702,54900,5.2,High School,Rent,No
+28,61400,621,33000,3.9,Bachelor,Mortgage,No
+42,34900,632,21100,9.2,High School,Mortgage,No
+30,78900,677,16000,9.2,High School,Mortgage,Yes
+60,57200,584,22500,5.5,High School,Rent,No
+39,55500,714,23600,5.6,High School,Mortgage,Yes
+25,115500,660,8400,5.0,High School,Own,Yes
+46,80300,658,23500,0.8,Master,Rent,Yes
+35,49700,580,28200,1.0,Bachelor,Rent,Yes
+30,59600,500,41100,4.4,Bachelor,Rent,No
+47,91000,668,37800,6.9,Bachelor,Mortgage,No
+23,57600,841,40400,3.0,High School,Mortgage,No
+41,66600,724,5400,15.4,Master,Mortgage,Yes
+49,93300,682,15900,12.3,Bachelor,Rent,Yes
+28,48600,634,38100,7.2,High School,Rent,No
+29,105200,693,29200,7.9,Bachelor,Mortgage,Yes
+56,97000,727,5300,3.0,Master,Mortgage,Yes
+35,75400,583,45200,7.9,Master,Own,No
+38,93000,767,43600,6.6,Bachelor,Rent,Yes
+57,74700,725,32400,9.6,Bachelor,Mortgage,Yes
+61,72000,723,8300,3.9,High School,Mortgage,Yes
+25,88700,713,43300,5.0,Master,Mortgage,Yes
+23,40400,650,34200,3.0,High School,Mortgage,No
+27,70800,719,44100,7.0,Master,Mortgage,No
+63,92500,727,42600,10.0,Bachelor,Own,Yes
+25,62000,636,45200,5.0,Bachelor,Rent,No
+50,61900,619,30900,6.0,Bachelor,Rent,No
+39,45700,659,12000,9.1,High School,Mortgage,Yes
+47,69300,784,38600,8.1,High School,Mortgage,No
+55,99300,594,36000,8.5,High School,Rent,No
+31,37700,536,42100,4.1,High School,Rent,No
+57,72200,682,13500,8.1,Bachelor,Rent,Yes
+35,100000,692,14700,10.5,Bachelor,Own,Yes
+52,68900,680,49500,15.3,High School,Rent,No
+36,97500,704,42500,12.8,Master,Rent,Yes
+29,65700,648,50400,9.0,Master,Rent,No
+35,86700,791,42900,4.2,Master,Rent,Yes
+44,85500,558,34900,12.4,Master,Rent,No
+61,80400,613,37700,8.9,High School,Mortgage,No
+42,106100,684,49500,18.9,Bachelor,Rent,No
+37,113400,574,33900,4.0,Bachelor,Own,Yes
+39,77000,659,36600,3.8,Bachelor,Rent,No
+45,63900,788,12800,5.0,High School,Mortgage,Yes
+47,78100,675,28700,0.5,Master,Own,Yes
+46,52100,673,40800,5.4,High School,Mortgage,No
+62,63100,569,18500,4.2,High School,Mortgage,No
+50,67200,620,15100,8.8,Bachelor,Rent,No
+36,76700,644,20700,9.7,Bachelor,Rent,Yes
+22,88100,656,17100,2.0,Bachelor,Mortgage,Yes
+46,49200,750,15700,12.8,High School,Own,Yes
+28,100600,730,26200,5.1,Master,Mortgage,Yes
+30,79900,591,50400,3.5,High School,Mortgage,No
+45,62500,681,30400,10.5,High School,Mortgage,No
+22,37500,684,14400,1.4,Master,Mortgage,No
+29,73900,756,8800,9.0,Master,Rent,Yes
+45,114000,816,39800,13.9,Master,Mortgage,Yes
+32,80400,599,24100,5.7,Master,Own,No
+38,44600,590,46100,0.5,Bachelor,Rent,No
+29,63700,569,38000,9.0,Bachelor,Mortgage,No
+56,76000,654,44800,7.4,High School,Rent,No
+56,88900,715,18600,14.2,Bachelor,Mortgage,Yes
+54,58300,734,39600,0.5,Bachelor,Rent,No
+26,51400,650,18200,5.0,High School,Mortgage,Yes
+63,64500,640,52000,8.0,Bachelor,Own,No
+60,55200,669,36800,8.2,Bachelor,Rent,No
+62,87900,617,21200,5.7,High School,Mortgage,No
+49,59500,818,18500,11.1,High School,Own,Yes
+28,87100,559,14500,2.7,Bachelor,Own,No
+30,88100,694,39700,7.3,High School,Rent,No
+29,102300,841,15900,8.6,Master,Rent,Yes
+33,67000,666,34800,10.6,Bachelor,Rent,No
+55,83200,662,18200,11.6,Bachelor,Own,Yes
+54,64400,637,38100,2.4,Bachelor,Own,No
+44,58300,647,45700,0.5,Master,Mortgage,Yes
+45,85100,781,43900,14.4,Bachelor,Own,Yes
+58,52400,500,43000,9.7,Bachelor,Mortgage,No
+56,88500,795,14400,4.3,Bachelor,Mortgage,Yes
+61,62600,556,9400,15.8,High School,Rent,No
+43,87900,660,39900,8.6,Master,Own,No
+48,83800,645,23400,13.9,Bachelor,Rent,Yes
+56,67300,710,26600,8.3,Bachelor,Own,Yes
+22,87000,559,6600,2.0,Master,Own,No
+56,85600,713,18000,16.8,Master,Mortgage,Yes
+58,85800,830,6700,6.8,Bachelor,Rent,Yes
+35,65300,562,49000,12.9,Master,Rent,No
+24,69100,681,17200,4.0,Bachelor,Rent,Yes
+22,99300,638,32900,2.0,Bachelor,Rent,No
+26,47800,685,6900,3.2,Bachelor,Rent,Yes
+47,63500,665,38300,11.4,Bachelor,Own,No
+35,77200,625,21200,13.3,High School,Mortgage,No
+60,77800,710,49900,0.5,Master,Rent,No
+48,82800,812,49400,2.1,Master,Rent,No
+30,61400,648,21300,0.5,High School,Mortgage,No
+36,93500,737,50000,6.7,Master,Mortgage,Yes
+36,85900,581,54800,11.6,High School,Mortgage,No
+47,88000,608,46300,15.5,Bachelor,Own,No
+63,67700,702,47200,8.4,Bachelor,Mortgage,No
+34,80900,786,17500,14.0,High School,Own,Yes
+53,109500,721,33800,1.1,Master,Own,Yes
+60,72200,646,8400,0.5,Master,Rent,No
+53,53700,657,9700,7.7,Bachelor,Own,Yes
+25,77900,579,54900,5.0,High School,Rent,No
+51,59200,706,21300,7.8,High School,Own,Yes
+58,24000,703,42400,0.5,Bachelor,Rent,No
+44,98400,653,45300,7.6,Master,Own,No
+60,54200,622,47900,1.5,Bachelor,Own,No
+36,63900,684,54900,11.3,High School,Own,No
+64,79700,642,17100,9.8,Bachelor,Own,Yes
+50,69400,662,7000,3.3,Bachelor,Rent,Yes
+57,81300,833,25600,5.4,Bachelor,Rent,No
+34,47400,634,11500,2.7,High School,Mortgage,No
+53,80500,648,6100,7.7,Bachelor,Rent,No
+28,66900,617,23000,8.0,Bachelor,Mortgage,No
+43,91000,738,44200,3.1,Master,Rent,Yes
+49,85700,665,33300,10.5,Bachelor,Own,Yes
+23,48800,605,20600,3.0,Bachelor,Mortgage,No
+63,98300,786,37700,4.0,Master,Own,Yes
+27,50800,762,16600,7.0,High School,Rent,Yes
+49,91900,637,5700,2.8,Master,Own,Yes
+49,74900,531,43200,5.2,Bachelor,Own,No
+41,87500,755,36200,2.0,High School,Mortgage,Yes
+51,79300,623,43100,17.8,Bachelor,Mortgage,No
+32,65600,724,6900,8.2,Bachelor,Own,Yes
+49,57100,511,46900,4.5,High School,Rent,No
+46,67500,733,36000,9.1,Bachelor,Mortgage,No
+60,85300,587,33200,7.4,Bachelor,Rent,No
+54,41200,703,36200,6.9,Bachelor,Rent,No
+22,35400,646,48200,2.0,High School,Rent,No
+48,68900,596,34300,11.8,Master,Rent,No
+34,97500,656,34000,5.3,Master,Rent,Yes
+62,110900,747,54500,5.1,Master,Rent,Yes
+24,64900,672,42800,4.0,Bachelor,Own,No
+60,49600,698,27100,0.5,High School,Mortgage,No
+27,63900,812,40400,0.5,Bachelor,Own,No
+29,83700,560,24500,9.0,High School,Mortgage,No
+48,54700,779,16400,16.2,High School,Rent,Yes
+30,74500,679,34800,6.8,Bachelor,Mortgage,No
+58,92600,615,51400,10.9,Bachelor,Mortgage,No
+54,82500,576,51500,9.6,Bachelor,Rent,No
+63,93500,669,22100,23.4,Bachelor,Mortgage,Yes
+45,96300,754,31400,13.6,Bachelor,Rent,Yes
+36,24000,628,15600,7.4,High School,Mortgage,No
+53,90000,795,54800,3.2,Master,Mortgage,No
+53,50800,546,54100,0.5,Bachelor,Rent,No
+45,39800,647,37500,9.0,Bachelor,Rent,Yes
+62,66200,571,45200,4.2,High School,Own,No
+33,87800,707,40800,0.9,Bachelor,Mortgage,Yes
+60,65300,731,34700,4.8,Bachelor,Rent,Yes
+23,72300,638,7700,2.6,High School,Own,Yes
+24,85800,500,27700,4.0,High School,Rent,Yes
+58,100500,703,38700,12.4,Bachelor,Mortgage,Yes
+38,101100,721,38900,8.0,Bachelor,Own,Yes
+23,69000,697,23700,3.0,High School,Rent,Yes
+23,79000,767,52100,3.0,Master,Rent,No
+49,27600,559,13400,3.7,High School,Rent,No
+44,76300,723,30000,15.6,Bachelor,Rent,Yes
+58,71700,758,39500,10.7,Master,Rent,No
+53,104400,557,39900,2.8,Bachelor,Mortgage,Yes
+54,67200,690,37400,7.0,Bachelor,Rent,Yes
+22,66600,628,18800,2.0,Bachelor,Mortgage,No
+40,63200,657,12800,1.1,High School,Own,Yes
+23,78400,700,36800,3.0,Master,Own,No
+47,113500,660,35000,17.5,Bachelor,Mortgage,Yes
+53,64000,613,14000,1.0,Master,Rent,Yes
+27,63900,666,40300,7.0,High School,Mortgage,No
+53,44300,569,27800,4.7,High School,Mortgage,No
+25,34200,563,38400,5.0,High School,Mortgage,Yes
+32,57000,710,46900,5.0,Bachelor,Rent,No
+38,65800,579,13500,3.7,Bachelor,Own,No
+59,76100,722,6000,8.2,Master,Mortgage,Yes
+45,54100,692,44000,3.8,Bachelor,Rent,No
+26,55900,529,35500,6.0,Master,Rent,No
+55,59700,610,40000,7.7,High School,Mortgage,No
+27,55100,747,46900,6.8,Master,Own,No
+43,79900,601,45100,3.5,Bachelor,Mortgage,No
+32,69600,633,53000,5.1,Bachelor,Own,No
+37,61900,697,31800,11.8,Master,Rent,No
+54,69000,726,29400,10.5,Bachelor,Mortgage,No
+30,52200,637,25100,3.1,Bachelor,Mortgage,No
+27,66100,620,12700,7.0,High School,Rent,No
+37,90300,788,33600,11.8,High School,Rent,Yes
+50,40800,779,18900,0.5,Master,Own,Yes
+24,68900,741,51100,4.0,Bachelor,Rent,No
+41,64800,671,34200,4.7,Bachelor,Mortgage,No
+57,87200,619,34600,10.9,Bachelor,Rent,No
+40,60900,599,22700,4.2,High School,Rent,No
+47,39100,686,7600,0.5,High School,Rent,No
+24,56900,690,6600,0.5,Bachelor,Own,Yes
+40,57500,765,26200,8.2,Bachelor,Own,Yes
+41,82500,725,9200,9.3,High School,Own,Yes
+53,66600,553,35300,3.5,Bachelor,Mortgage,No
+28,95800,764,49000,8.0,High School,Rent,Yes
+62,61500,587,49100,0.5,Bachelor,Mortgage,Yes
+54,48500,625,38000,7.7,High School,Mortgage,No
+61,37000,665,15600,1.9,Bachelor,Own,Yes
+60,35200,794,48100,4.7,Bachelor,Rent,No
+39,43300,850,49300,8.2,Bachelor,Mortgage,No
+61,61200,707,14800,3.7,High School,Rent,Yes
+22,63600,650,41900,2.0,High School,Rent,No
+32,47900,693,19300,12.0,Bachelor,Mortgage,No
+49,84200,744,45100,5.1,Bachelor,Mortgage,Yes
+46,67900,642,54900,12.2,Bachelor,Rent,No
+44,57500,794,6500,2.4,High School,Rent,Yes
+52,103700,708,49900,10.6,Bachelor,Mortgage,Yes
+51,108400,731,36100,15.2,Master,Own,Yes
+63,57800,710,53700,0.5,Bachelor,Own,No
+56,40800,680,28300,4.0,High School,Own,No
+28,32900,706,47400,8.0,Bachelor,Own,No
+37,47500,607,8100,7.0,High School,Rent,Yes
+47,60100,619,21800,9.9,High School,Mortgage,Yes
+23,59800,579,8400,3.0,Master,Mortgage,No
+22,52000,689,53800,2.0,High School,Rent,No
+33,72000,728,45800,7.2,Bachelor,Own,No
+26,65200,699,47600,6.0,Bachelor,Rent,No
+58,61500,788,51900,9.3,Bachelor,Own,No
+53,76700,672,9300,9.7,Bachelor,Mortgage,Yes
+30,67000,716,24300,5.9,High School,Mortgage,Yes
+62,49100,572,8600,5.6,Bachelor,Mortgage,No
+56,94400,655,15500,5.8,Bachelor,Own,Yes
+40,62200,715,16500,10.0,High School,Mortgage,Yes
+37,69400,731,28500,5.9,Bachelor,Mortgage,Yes
+24,69500,645,18400,4.0,High School,Rent,Yes
+41,78300,668,10000,18.4,High School,Mortgage,Yes
+45,94000,570,13400,12.4,Bachelor,Rent,No
+54,64800,638,12400,6.4,High School,Mortgage,No
+45,67800,733,53700,14.0,Bachelor,Mortgage,No
+32,75700,715,43000,6.0,Bachelor,Mortgage,No
+29,54000,695,53400,0.5,Master,Rent,No
+57,57600,663,27000,3.0,High School,Rent,No
+59,52000,656,18900,0.5,High School,Mortgage,No
+61,55700,609,44900,6.2,High School,Rent,No
+41,69400,720,21300,8.1,Bachelor,Rent,Yes
+56,47800,685,20000,16.4,Bachelor,Rent,No
+46,53600,694,16600,9.6,High School,Own,Yes
+56,84000,638,11500,6.9,Master,Mortgage,No
+46,69400,506,17800,12.1,High School,Rent,No
+50,44100,733,22800,0.5,Bachelor,Rent,Yes
+39,95800,649,38700,9.2,Bachelor,Rent,No
+39,72700,605,8100,11.9,Master,Own,No
+23,80200,727,15500,0.6,Bachelor,Mortgage,Yes
+56,98100,657,45500,13.7,Master,Rent,No
+37,62000,742,12300,9.7,Bachelor,Rent,Yes
+62,113000,743,22100,5.9,Master,Rent,Yes
+57,44000,702,48200,11.2,High School,Mortgage,No
+54,113800,595,12700,19.4,Master,Own,No
+25,86000,769,9100,5.0,Bachelor,Rent,Yes
+54,73000,689,29200,9.2,Master,Rent,No
+35,93900,656,20100,5.7,Bachelor,Rent,Yes
+42,62100,673,33200,3.8,Bachelor,Own,No
+41,81800,542,45200,12.2,Bachelor,Rent,No
+29,71100,699,11900,3.7,Bachelor,Own,Yes
+28,59200,583,34000,8.0,High School,Mortgage,No
+24,71400,567,30300,4.0,High School,Rent,No
+38,78800,560,12200,10.4,High School,Rent,No
+54,32200,726,36200,9.7,High School,Rent,Yes
+33,113100,649,18700,13.0,Master,Mortgage,Yes
+43,28600,755,29400,5.4,High School,Own,Yes
+43,100600,648,9100,6.7,Master,Mortgage,Yes
+51,86000,550,28000,3.1,Bachelor,Mortgage,No
+59,39300,564,20300,5.8,High School,Rent,No
+59,66500,758,46100,9.9,Bachelor,Own,No
+29,52900,645,7800,9.0,Bachelor,Own,Yes
+48,62200,622,25900,3.4,Bachelor,Rent,No
+48,71200,681,27900,12.3,Bachelor,Own,Yes
+55,93800,721,41300,14.8,Bachelor,Mortgage,Yes
+42,87700,763,33700,10.1,High School,Mortgage,Yes
+51,120000,810,38400,17.4,Master,Mortgage,Yes
+54,68800,640,43900,4.1,Master,Own,No
+49,60400,562,48100,1.8,Bachelor,Mortgage,No
+54,24000,606,20700,0.5,High School,Rent,No
+26,54700,677,31900,6.0,Bachelor,Rent,No
+40,82900,604,47000,11.3,High School,Own,No
+25,87100,607,54500,5.0,High School,Rent,No
+56,41100,674,49500,9.4,High School,Rent,No
+38,54200,654,23600,2.4,Bachelor,Mortgage,No
+49,97800,689,14800,20.2,Master,Mortgage,Yes
+51,77400,616,29500,8.6,Bachelor,Mortgage,No
+50,57600,642,42100,8.5,Bachelor,Own,No
+27,78000,604,29600,7.0,Bachelor,Rent,No
+56,66000,732,29200,10.4,Bachelor,Rent,Yes
+62,72700,747,46900,9.1,Bachelor,Rent,No
+58,88600,542,23100,4.0,Master,Own,No
+45,64600,595,48000,10.4,High School,Mortgage,No
+50,87000,567,25300,17.4,Master,Rent,No
+52,77700,624,21400,14.7,Bachelor,Own,No
+56,79600,668,27700,16.0,Bachelor,Own,Yes
+54,61800,554,43100,5.4,Bachelor,Own,No
+42,61100,593,11300,3.1,Bachelor,Own,No
+53,111700,620,14800,7.4,Master,Rent,Yes
+44,94100,699,52600,8.3,Master,Own,No
+54,72900,675,13800,13.5,Bachelor,Mortgage,Yes
+24,65100,610,33400,0.5,High School,Own,No
+39,74700,684,34000,15.6,Bachelor,Mortgage,No
+46,103800,649,29500,7.2,Master,Own,Yes
+63,65700,645,37200,5.9,High School,Mortgage,No
+52,63500,789,16500,2.9,Bachelor,Rent,No
+24,70700,769,32600,0.5,Bachelor,Mortgage,Yes
+61,48200,556,23600,12.1,Bachelor,Own,No
+45,41800,711,38100,8.4,High School,Own,Yes
+53,42400,710,12100,1.6,Bachelor,Rent,Yes
+43,78400,587,33500,1.5,Master,Rent,No
+44,90700,743,14300,6.3,High School,Rent,Yes
+23,95800,800,18900,3.0,High School,Mortgage,Yes
+48,93500,599,15900,6.7,Master,Own,No
+63,61600,593,14100,0.5,High School,Rent,No
+23,45200,728,46300,3.0,Master,Mortgage,No
+47,60200,682,19300,6.6,Bachelor,Own,No
+38,38400,688,51400,0.5,High School,Mortgage,No
+61,72100,695,53500,7.7,Master,Mortgage,No
+54,67100,695,33600,6.8,Bachelor,Mortgage,No
+30,65500,565,12200,10.0,Bachelor,Mortgage,No
+64,47000,731,23700,17.2,Bachelor,Rent,No
+60,91800,770,44900,13.6,Bachelor,Mortgage,Yes
+50,40700,631,23400,6.7,High School,Mortgage,No
+63,69300,664,9400,2.5,Bachelor,Own,Yes
+47,136400,597,32800,20.9,Master,Mortgage,No
+56,45400,690,47300,8.3,High School,Own,No
+46,26200,682,44800,8.1,Bachelor,Rent,No
+45,66300,661,13800,7.9,Bachelor,Mortgage,Yes
+34,92600,767,38600,9.0,Bachelor,Rent,Yes
+28,96000,660,16000,7.3,High School,Rent,Yes
+57,58000,702,15900,5.1,Master,Mortgage,Yes
+41,77300,596,48700,5.3,Bachelor,Own,No
+22,46000,650,17500,2.0,High School,Rent,No
+29,56500,646,18200,5.3,High School,Mortgage,Yes
+37,104900,708,5000,4.4,High School,Own,Yes
+35,45100,624,48500,8.5,Bachelor,Rent,No
+33,74600,661,44600,6.7,Bachelor,Mortgage,No
+44,101000,750,36400,15.5,Master,Mortgage,No
+36,82100,643,42500,0.5,Bachelor,Mortgage,No
+49,70000,547,12600,13.5,High School,Rent,No
+55,84600,809,27900,14.2,Bachelor,Rent,Yes
+23,55600,762,22600,0.5,Bachelor,Own,Yes
+53,64400,567,9700,6.3,High School,Mortgage,No
+44,53100,708,29300,6.1,High School,Rent,Yes
+43,64400,626,51000,1.0,High School,Own,No
+46,60300,681,7000,4.1,Bachelor,Rent,Yes
+43,71700,691,19600,2.4,Bachelor,Mortgage,No
+43,81600,658,15400,16.8,Bachelor,Rent,Yes
+63,109500,635,16900,12.7,Master,Own,Yes
+27,81500,624,50400,7.0,Master,Rent,No
+36,44000,582,28400,11.6,Bachelor,Rent,No
+64,99600,625,28300,2.4,Master,Rent,No
+58,42200,644,43000,5.4,High School,Rent,No
+54,52700,603,12700,10.4,High School,Own,No
+29,43600,701,29400,1.9,High School,Own,No
+26,83900,789,26500,6.0,High School,Rent,Yes
+60,31700,599,34800,6.8,Bachelor,Mortgage,No
+25,136500,730,55000,5.0,Master,Mortgage,Yes
+27,79400,712,43500,7.0,High School,Own,Yes
+53,68300,702,24900,10.2,High School,Mortgage,No
+51,68500,673,46400,6.2,Bachelor,Rent,No
+56,95700,741,13500,13.8,Master,Mortgage,Yes
+61,74500,707,6500,2.6,Bachelor,Mortgage,Yes
+37,86900,586,15200,11.1,Bachelor,Rent,Yes
+34,75200,736,22000,11.0,High School,Mortgage,Yes
+63,61400,729,30500,6.5,High School,Rent,Yes
+51,82000,619,35800,9.6,Master,Own,No
+40,73300,673,50500,1.7,Master,Rent,No
+38,63600,715,30500,12.6,High School,Mortgage,Yes
+40,102900,674,30100,7.1,Master,Mortgage,Yes
+49,79200,754,7500,5.4,Bachelor,Mortgage,Yes
+47,36900,823,6700,13.2,Master,Rent,Yes
+58,79200,615,32600,4.5,Bachelor,Mortgage,No
+47,66700,562,26900,1.0,Bachelor,Mortgage,No
+44,62300,685,47000,0.5,Bachelor,Mortgage,No
+30,67000,720,13000,10.0,Bachelor,Mortgage,Yes
+33,74200,653,6200,1.6,High School,Mortgage,No
+22,71500,778,27500,2.0,High School,Own,Yes
+22,48700,553,16900,0.5,Bachelor,Rent,No
+55,89100,733,7500,16.5,Bachelor,Own,Yes
+53,45400,606,41200,9.1,High School,Mortgage,No
+46,46200,781,10600,7.5,Bachelor,Rent,Yes
+61,69100,817,35400,5.3,Master,Rent,Yes
+22,69900,610,19100,2.0,High School,Rent,No
+37,88500,639,13700,7.8,Bachelor,Own,Yes
+60,87400,744,24000,13.5,Bachelor,Mortgage,Yes
+26,94300,655,45100,6.0,Master,Own,No
+43,71900,666,24600,8.8,High School,Mortgage,Yes
+50,57900,662,42500,6.2,Bachelor,Mortgage,No
+24,86600,535,11300,4.0,Master,Rent,No
+33,99800,687,43600,9.5,Master,Rent,No
+47,76200,620,16800,0.5,Bachelor,Mortgage,No
+37,85000,641,38900,1.3,Bachelor,Rent,No
+58,88800,789,33300,11.7,Bachelor,Rent,Yes
+43,91000,588,51500,8.9,Master,Mortgage,No
+50,89800,742,24400,7.1,Bachelor,Mortgage,Yes
+35,61200,641,8300,8.1,High School,Own,Yes
+49,69800,647,6000,9.7,Master,Own,Yes
+26,65400,724,46300,5.3,Bachelor,Mortgage,No
+51,53500,682,31200,4.1,Bachelor,Mortgage,No
+26,47000,695,43800,6.0,High School,Mortgage,No
+33,63100,736,16700,3.1,Bachelor,Own,Yes
+37,59700,636,22300,10.0,Bachelor,Rent,No
+47,57100,613,6500,0.5,Bachelor,Mortgage,No
+47,33600,562,53100,13.1,High School,Own,Yes
+42,78300,611,38400,10.4,Bachelor,Rent,No
+60,85200,850,51700,9.3,Master,Mortgage,No
+57,52800,750,18300,12.9,High School,Mortgage,Yes
+54,105400,590,35600,16.3,Master,Rent,No
+51,94600,585,38900,13.1,Bachelor,Rent,No
+58,45700,688,20900,0.5,Master,Rent,No
+44,50200,696,47400,1.6,Bachelor,Rent,No
+31,54000,698,52400,4.9,Bachelor,Rent,No
+26,52300,637,49200,6.0,Bachelor,Own,No
+57,101700,680,42000,10.6,Master,Rent,No
+55,63800,688,18900,4.4,Bachelor,Mortgage,Yes
+52,67900,673,19100,8.9,Bachelor,Rent,Yes
+31,31000,500,53200,4.2,Bachelor,Own,Yes
+40,91300,665,5500,4.9,Master,Rent,Yes
+53,40900,585,40800,1.0,Bachelor,Mortgage,No
+22,65500,678,40300,2.0,Bachelor,Own,No
+26,68400,850,36100,1.2,Bachelor,Own,Yes
+25,102200,717,54500,3.1,Master,Rent,Yes
+37,44400,627,20600,13.3,High School,Own,No
+45,24000,706,22000,3.3,Bachelor,Mortgage,Yes
+37,75700,708,8900,17.0,High School,Mortgage,Yes
+23,98000,718,27100,3.0,Bachelor,Rent,Yes
+49,95000,730,18100,8.9,Bachelor,Rent,Yes
+53,70200,822,22200,3.7,Bachelor,Mortgage,Yes
+48,67000,581,46700,11.5,Bachelor,Mortgage,No
+41,82600,712,51800,5.1,Bachelor,Mortgage,No
+45,54800,588,14300,8.6,Bachelor,Mortgage,No
+33,76200,714,23600,13.0,High School,Own,Yes
+56,80100,606,51400,7.5,Bachelor,Rent,No
+54,87500,648,8100,13.7,High School,Mortgage,Yes
+54,107100,670,9600,4.5,High School,Rent,Yes
+64,78400,747,13100,7.8,Bachelor,Own,Yes
+58,73100,739,34800,16.9,Bachelor,Mortgage,Yes
+33,67400,573,12500,4.9,Bachelor,Own,No
+24,35000,649,53400,4.0,Bachelor,Rent,No
+22,51900,603,27300,2.0,Bachelor,Rent,No
+54,72900,575,30100,5.2,Master,Rent,No
+61,66000,649,17300,11.2,Bachelor,Rent,No
+31,77900,650,28500,11.0,Bachelor,Rent,Yes
+64,50500,837,38100,11.1,High School,Own,Yes
+50,82800,709,42600,0.5,Bachelor,Rent,Yes
+34,67300,563,42700,4.4,Bachelor,Rent,No
+33,70000,625,33900,6.8,Bachelor,Own,No
+52,65200,741,50200,7.6,Bachelor,Mortgage,No
+23,68400,823,45900,3.0,Bachelor,Own,No
+56,87500,561,42900,8.9,Bachelor,Rent,No
+44,48000,512,7800,1.3,Bachelor,Mortgage,No
+38,74000,811,5300,9.9,Master,Rent,Yes
+47,69900,697,15600,11.1,Bachelor,Rent,Yes
+29,60600,596,38200,9.0,Master,Own,No
+50,53300,697,25600,13.4,High School,Rent,No
+47,58100,500,25100,12.2,High School,Mortgage,No
+31,80100,675,49200,10.3,High School,Mortgage,No
+47,75800,696,49800,7.6,Bachelor,Rent,No
+55,78100,743,50500,0.5,Master,Own,Yes
+62,79400,598,20700,10.1,High School,Rent,No
+28,81100,682,39600,8.0,Master,Mortgage,No
+25,65000,595,18600,5.0,High School,Own,No
+32,74100,690,14500,1.6,Master,Mortgage,No
+50,69900,601,14200,2.6,Bachelor,Own,No
+57,57500,629,22100,13.3,High School,Rent,No
+46,27500,565,26500,7.8,Bachelor,Mortgage,No
+42,63300,712,46500,11.4,High School,Rent,No
+57,87300,744,11000,8.1,High School,Mortgage,Yes
+31,88400,663,41700,8.1,Bachelor,Own,No
+58,106600,695,31600,12.7,Master,Rent,Yes
+30,90700,573,19400,5.4,Bachelor,Mortgage,No
+45,73800,648,29600,8.5,Bachelor,Rent,No
+56,72400,666,20000,5.7,Bachelor,Mortgage,Yes
+56,57800,850,34800,5.8,Bachelor,Mortgage,No
+57,54100,574,26700,6.5,High School,Own,Yes
